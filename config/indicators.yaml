@@ -1,0 +1,55 @@
+# Indicator mapping for HIC Data Engineer assignment
+# Period: Annex A (Jan 2025 – Dec 2025). Section 4 listed 2023–2024, but the demo
+# instance has no analytics coverage for those years for the target indicators.
+
+dhis2:
+  org_unit_level: 2  # District in Sierra Leone demo hierarchy
+  default_start: "2025-01"
+  default_end: "2025-12"
+
+indicators:
+  - key: malaria_confirmed_cases
+    label: "Malaria Confirmed Cases"
+    # Preferred search terms from Annex A (no usable district analytics in 2025)
+    search_terms:
+      - "Malaria confirmed"
+    # Production proxy: RDT positive = laboratory-confirmed malaria cases
+    preferred_ids:
+      - "wZwzzRnr9N4"  # Rapid diagnostic test for Malaria positive
+    aggregation: single
+    notes: >
+      Exact "Malaria confirmed *" (CI/foci) data elements exist but return 0
+      analytics rows at district level for 2025. Using RDT positive as HMIS proxy.
+
+  - key: anc_1st_visit
+    label: "ANC 1st Visit"
+    search_terms:
+      - "ANC 1st"
+    preferred_ids:
+      - "fbfJHSPpUQD"  # ANC 1st visit
+    aggregation: single
+    notes: Exact match on demo instance.
+
+  - key: fully_immunised_under_1
+    label: "Fully Immunised Under 1"
+    search_terms:
+      - "Fully immunised"
+      - "Fully Immunized"
+    preferred_ids:
+      - "UOlfIjgN8X6"  # Fully Immunized child
+    aggregation: single
+    notes: Demo spelling uses "Immunized" (US).
+
+  - key: opd_attendance
+    label: "OPD Attendance"
+    search_terms:
+      - "OPD Attendance"
+      - "OPD"
+    preferred_ids: []
+    # No OPD Attendance DE exists. Proxy = sum of Morbidity group "new" case DEs.
+    aggregation: sum_morbidity_new
+    morbidity_group_name: "Morbidity"
+    notes: >
+      No data element named OPD Attendance on the demo. Proxy is the sum of
+      Morbidity data-element-group members whose names end with "new"
+      (excluding follow-up / referral variants), used as OPD caseload proxy.

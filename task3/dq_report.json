@@ -1,0 +1,390 @@
+{
+  "row_count": 588,
+  "periods": [
+    "202501",
+    "202502",
+    "202503",
+    "202504",
+    "202505",
+    "202506",
+    "202507",
+    "202508",
+    "202509",
+    "202510",
+    "202511",
+    "202512"
+  ],
+  "district_count": 13,
+  "checks": [
+    {
+      "check": "temporal_completeness",
+      "passed": false,
+      "finding_count": 4,
+      "findings": [
+        {
+          "check": "temporal_completeness",
+          "severity": "warning",
+          "message": "malaria_confirmed_cases: 9 missing district-period cells out of 156 expected",
+          "details": {
+            "indicator_key": "malaria_confirmed_cases",
+            "missing_count": 9,
+            "sample_missing": [
+              {
+                "org_unit_id": "TEQlaapDQoK",
+                "org_unit_name": "Port Loko",
+                "period": "202512"
+              },
+              {
+                "org_unit_id": "Vth0fbpFcsO",
+                "org_unit_name": "Kono",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "Vth0fbpFcsO",
+                "org_unit_name": "Kono",
+                "period": "202511"
+              },
+              {
+                "org_unit_id": "bL4ooGhyHRQ",
+                "org_unit_name": "Pujehun",
+                "period": "202512"
+              },
+              {
+                "org_unit_id": "fdc6uOvgoji",
+                "org_unit_name": "Bombali",
+                "period": "202511"
+              },
+              {
+                "org_unit_id": "lc3eMKXaEfw",
+                "org_unit_name": "Bonthe",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "lc3eMKXaEfw",
+                "org_unit_name": "Bonthe",
+                "period": "202512"
+              },
+              {
+                "org_unit_id": "qhqAxPSTUXp",
+                "org_unit_name": "Koinadugu",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "qhqAxPSTUXp",
+                "org_unit_name": "Koinadugu",
+                "period": "202512"
+              }
+            ]
+          }
+        },
+        {
+          "check": "temporal_completeness",
+          "severity": "warning",
+          "message": "anc_1st_visit: 8 missing district-period cells out of 156 expected",
+          "details": {
+            "indicator_key": "anc_1st_visit",
+            "missing_count": 8,
+            "sample_missing": [
+              {
+                "org_unit_id": "TEQlaapDQoK",
+                "org_unit_name": "Port Loko",
+                "period": "202512"
+              },
+              {
+                "org_unit_id": "Vth0fbpFcsO",
+                "org_unit_name": "Kono",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "Vth0fbpFcsO",
+                "org_unit_name": "Kono",
+                "period": "202511"
+              },
+              {
+                "org_unit_id": "fdc6uOvgoji",
+                "org_unit_name": "Bombali",
+                "period": "202511"
+              },
+              {
+                "org_unit_id": "lc3eMKXaEfw",
+                "org_unit_name": "Bonthe",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "lc3eMKXaEfw",
+                "org_unit_name": "Bonthe",
+                "period": "202512"
+              },
+              {
+                "org_unit_id": "qhqAxPSTUXp",
+                "org_unit_name": "Koinadugu",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "qhqAxPSTUXp",
+                "org_unit_name": "Koinadugu",
+                "period": "202512"
+              }
+            ]
+          }
+        },
+        {
+          "check": "temporal_completeness",
+          "severity": "warning",
+          "message": "fully_immunised_under_1: 11 missing district-period cells out of 156 expected",
+          "details": {
+            "indicator_key": "fully_immunised_under_1",
+            "missing_count": 11,
+            "sample_missing": [
+              {
+                "org_unit_id": "TEQlaapDQoK",
+                "org_unit_name": "Port Loko",
+                "period": "202512"
+              },
+              {
+                "org_unit_id": "Vth0fbpFcsO",
+                "org_unit_name": "Kono",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "Vth0fbpFcsO",
+                "org_unit_name": "Kono",
+                "period": "202511"
+              },
+              {
+                "org_unit_id": "bL4ooGhyHRQ",
+                "org_unit_name": "Pujehun",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "bL4ooGhyHRQ",
+                "org_unit_name": "Pujehun",
+                "period": "202511"
+              },
+              {
+                "org_unit_id": "bL4ooGhyHRQ",
+                "org_unit_name": "Pujehun",
+                "period": "202512"
+              },
+              {
+                "org_unit_id": "fdc6uOvgoji",
+                "org_unit_name": "Bombali",
+                "period": "202511"
+              },
+              {
+                "org_unit_id": "lc3eMKXaEfw",
+                "org_unit_name": "Bonthe",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "lc3eMKXaEfw",
+                "org_unit_name": "Bonthe",
+                "period": "202512"
+              },
+              {
+                "org_unit_id": "qhqAxPSTUXp",
+                "org_unit_name": "Koinadugu",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "qhqAxPSTUXp",
+                "org_unit_name": "Koinadugu",
+                "period": "202512"
+              }
+            ]
+          }
+        },
+        {
+          "check": "temporal_completeness",
+          "severity": "warning",
+          "message": "opd_attendance: 8 missing district-period cells out of 156 expected",
+          "details": {
+            "indicator_key": "opd_attendance",
+            "missing_count": 8,
+            "sample_missing": [
+              {
+                "org_unit_id": "TEQlaapDQoK",
+                "org_unit_name": "Port Loko",
+                "period": "202512"
+              },
+              {
+                "org_unit_id": "Vth0fbpFcsO",
+                "org_unit_name": "Kono",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "Vth0fbpFcsO",
+                "org_unit_name": "Kono",
+                "period": "202511"
+              },
+              {
+                "org_unit_id": "fdc6uOvgoji",
+                "org_unit_name": "Bombali",
+                "period": "202511"
+              },
+              {
+                "org_unit_id": "lc3eMKXaEfw",
+                "org_unit_name": "Bonthe",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "lc3eMKXaEfw",
+                "org_unit_name": "Bonthe",
+                "period": "202512"
+              },
+              {
+                "org_unit_id": "qhqAxPSTUXp",
+                "org_unit_name": "Koinadugu",
+                "period": "202510"
+              },
+              {
+                "org_unit_id": "qhqAxPSTUXp",
+                "org_unit_name": "Koinadugu",
+                "period": "202512"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "check": "unrealistic_values",
+      "passed": false,
+      "finding_count": 6,
+      "findings": [
+        {
+          "check": "unrealistic_values",
+          "severity": "warning",
+          "message": "anc_1st_visit / Port Loko: 1 outlier value(s) (IQR bounds 942.0\u20133190.0)",
+          "details": {
+            "indicator_key": "anc_1st_visit",
+            "org_unit_id": "TEQlaapDQoK",
+            "org_unit_name": "Port Loko",
+            "iqr_low": 942.0,
+            "iqr_high": 3190.0,
+            "outliers": [
+              {
+                "period": "202505",
+                "value": 3345.0
+              }
+            ]
+          }
+        },
+        {
+          "check": "unrealistic_values",
+          "severity": "warning",
+          "message": "anc_1st_visit / Western Area: 1 outlier value(s) (IQR bounds 2057.2\u20135959.2)",
+          "details": {
+            "indicator_key": "anc_1st_visit",
+            "org_unit_id": "at6UHUQatSo",
+            "org_unit_name": "Western Area",
+            "iqr_low": 2057.25,
+            "iqr_high": 5959.25,
+            "outliers": [
+              {
+                "period": "202505",
+                "value": 6836.0
+              }
+            ]
+          }
+        },
+        {
+          "check": "unrealistic_values",
+          "severity": "warning",
+          "message": "anc_1st_visit / Bombali: 1 outlier value(s) (IQR bounds 1011.5\u20131991.5)",
+          "details": {
+            "indicator_key": "anc_1st_visit",
+            "org_unit_id": "fdc6uOvgoji",
+            "org_unit_name": "Bombali",
+            "iqr_low": 1011.5,
+            "iqr_high": 1991.5,
+            "outliers": [
+              {
+                "period": "202505",
+                "value": 2122.0
+              }
+            ]
+          }
+        },
+        {
+          "check": "unrealistic_values",
+          "severity": "warning",
+          "message": "anc_1st_visit / Kenema: 1 outlier value(s) (IQR bounds 1547.2\u20132353.2)",
+          "details": {
+            "indicator_key": "anc_1st_visit",
+            "org_unit_id": "kJq2mPyFEHo",
+            "org_unit_name": "Kenema",
+            "iqr_low": 1547.25,
+            "iqr_high": 2353.25,
+            "outliers": [
+              {
+                "period": "202505",
+                "value": 3013.0
+              }
+            ]
+          }
+        },
+        {
+          "check": "unrealistic_values",
+          "severity": "warning",
+          "message": "fully_immunised_under_1 / Port Loko: 1 outlier value(s) (IQR bounds 145.0\u2013409.0)",
+          "details": {
+            "indicator_key": "fully_immunised_under_1",
+            "org_unit_id": "TEQlaapDQoK",
+            "org_unit_name": "Port Loko",
+            "iqr_low": 145.0,
+            "iqr_high": 409.0,
+            "outliers": [
+              {
+                "period": "202509",
+                "value": 496.0
+              }
+            ]
+          }
+        },
+        {
+          "check": "unrealistic_values",
+          "severity": "warning",
+          "message": "malaria_confirmed_cases / Bombali: 1 outlier value(s) (IQR bounds -1476.0\u20137956.0)",
+          "details": {
+            "indicator_key": "malaria_confirmed_cases",
+            "org_unit_id": "fdc6uOvgoji",
+            "org_unit_name": "Bombali",
+            "iqr_low": -1476.0,
+            "iqr_high": 7956.0,
+            "outliers": [
+              {
+                "period": "202505",
+                "value": 8941.0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "check": "reporting_silence",
+      "passed": false,
+      "finding_count": 1,
+      "findings": [
+        {
+          "check": "reporting_silence",
+          "severity": "warning",
+          "message": "1 district(s) with \u22652 consecutive months of total non-reporting (all indicators)",
+          "details": {
+            "districts": [
+              {
+                "org_unit_id": "Vth0fbpFcsO",
+                "org_unit_name": "Kono",
+                "silent_from": "202510",
+                "silent_through": "202511",
+                "consecutive_months": 2
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "all_passed": false
+}

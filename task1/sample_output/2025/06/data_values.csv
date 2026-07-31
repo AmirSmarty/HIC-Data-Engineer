@@ -1,0 +1,53 @@
+period,org_unit_id,org_unit_name,data_element_id,data_element_name,indicator_key,value,extracted_at
+202506,O6uvpzGd5pu,Bo,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,2748,2026-07-31T13:20:25Z
+202506,PMa2VCrupOd,Kambia,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,1326,2026-07-31T13:20:25Z
+202506,TEQlaapDQoK,Port Loko,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,2703,2026-07-31T13:20:25Z
+202506,Vth0fbpFcsO,Kono,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,913,2026-07-31T13:20:25Z
+202506,at6UHUQatSo,Western Area,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,4702,2026-07-31T13:20:25Z
+202506,bL4ooGhyHRQ,Pujehun,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,1348,2026-07-31T13:20:25Z
+202506,eIQbndfxQMb,Tonkolili,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,2083,2026-07-31T13:20:25Z
+202506,fdc6uOvgoji,Bombali,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,1718,2026-07-31T13:20:25Z
+202506,jUb8gELQApl,Kailahun,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,1365,2026-07-31T13:20:25Z
+202506,jmIPBj66vD6,Moyamba,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,1390,2026-07-31T13:20:25Z
+202506,kJq2mPyFEHo,Kenema,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,2066,2026-07-31T13:20:25Z
+202506,lc3eMKXaEfw,Bonthe,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,796,2026-07-31T13:20:25Z
+202506,qhqAxPSTUXp,Koinadugu,fbfJHSPpUQD,ANC 1st visit,anc_1st_visit,655,2026-07-31T13:20:25Z
+202506,O6uvpzGd5pu,Bo,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,410,2026-07-31T13:20:25Z
+202506,PMa2VCrupOd,Kambia,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,114,2026-07-31T13:20:25Z
+202506,TEQlaapDQoK,Port Loko,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,235,2026-07-31T13:20:25Z
+202506,Vth0fbpFcsO,Kono,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,70,2026-07-31T13:20:25Z
+202506,at6UHUQatSo,Western Area,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,1746,2026-07-31T13:20:25Z
+202506,bL4ooGhyHRQ,Pujehun,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,260,2026-07-31T13:20:25Z
+202506,eIQbndfxQMb,Tonkolili,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,186,2026-07-31T13:20:25Z
+202506,fdc6uOvgoji,Bombali,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,283,2026-07-31T13:20:25Z
+202506,jUb8gELQApl,Kailahun,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,301,2026-07-31T13:20:25Z
+202506,jmIPBj66vD6,Moyamba,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,176,2026-07-31T13:20:25Z
+202506,kJq2mPyFEHo,Kenema,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,586,2026-07-31T13:20:25Z
+202506,lc3eMKXaEfw,Bonthe,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,91,2026-07-31T13:20:25Z
+202506,qhqAxPSTUXp,Koinadugu,UOlfIjgN8X6,Fully Immunized child,fully_immunised_under_1,144,2026-07-31T13:20:25Z
+202506,O6uvpzGd5pu,Bo,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,15635,2026-07-31T13:20:25Z
+202506,PMa2VCrupOd,Kambia,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,4158,2026-07-31T13:20:25Z
+202506,TEQlaapDQoK,Port Loko,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,9013,2026-07-31T13:20:25Z
+202506,Vth0fbpFcsO,Kono,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,3877,2026-07-31T13:20:25Z
+202506,at6UHUQatSo,Western Area,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,7843,2026-07-31T13:20:25Z
+202506,bL4ooGhyHRQ,Pujehun,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,7486,2026-07-31T13:20:25Z
+202506,eIQbndfxQMb,Tonkolili,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,7646,2026-07-31T13:20:25Z
+202506,fdc6uOvgoji,Bombali,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,6467,2026-07-31T13:20:25Z
+202506,jUb8gELQApl,Kailahun,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,8934,2026-07-31T13:20:25Z
+202506,jmIPBj66vD6,Moyamba,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,6699,2026-07-31T13:20:25Z
+202506,kJq2mPyFEHo,Kenema,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,7153,2026-07-31T13:20:25Z
+202506,lc3eMKXaEfw,Bonthe,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,1964,2026-07-31T13:20:25Z
+202506,qhqAxPSTUXp,Koinadugu,wZwzzRnr9N4,Rapid diagnostic test for Malaria positive,malaria_confirmed_cases,2502,2026-07-31T13:20:25Z
+202506,O6uvpzGd5pu,Bo,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,41558,2026-07-31T13:20:25Z
+202506,PMa2VCrupOd,Kambia,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,19335,2026-07-31T13:20:25Z
+202506,TEQlaapDQoK,Port Loko,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,38681,2026-07-31T13:20:25Z
+202506,Vth0fbpFcsO,Kono,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,9752,2026-07-31T13:20:25Z
+202506,at6UHUQatSo,Western Area,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,47990,2026-07-31T13:20:25Z
+202506,bL4ooGhyHRQ,Pujehun,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,22111,2026-07-31T13:20:25Z
+202506,eIQbndfxQMb,Tonkolili,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,28163,2026-07-31T13:20:25Z
+202506,fdc6uOvgoji,Bombali,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,26806,2026-07-31T13:20:25Z
+202506,jUb8gELQApl,Kailahun,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,18050,2026-07-31T13:20:25Z
+202506,jmIPBj66vD6,Moyamba,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,20945,2026-07-31T13:20:25Z
+202506,kJq2mPyFEHo,Kenema,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,28480,2026-07-31T13:20:25Z
+202506,lc3eMKXaEfw,Bonthe,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,9289,2026-07-31T13:20:25Z
+202506,qhqAxPSTUXp,Koinadugu,OPD_PROXY_MORBIDITY_NEW,OPD Attendance proxy (sum of Morbidity 'new' cases),opd_attendance,9237,2026-07-31T13:20:25Z
